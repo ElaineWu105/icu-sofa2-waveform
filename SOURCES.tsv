@@ -88,3 +88,20 @@ labels/README.md	new	new	Written on 2026-11-04
 finetune/arms/select/choose_checkpoint.py	new	new	Written on 2026-11-03	
 hierarchy/level3_day/evaluate_day.py	new	new	Written on 2026-11-06	
 labels/e2/e2.py	new	new	Written on 2026-11-06	
+l1_compressor/common_l1c.py	11.24/l1_compress/common_l1c.py	edited	Merged with the helpers it imported from 11.21/hierarchy_v5/common_v5.py (patient groups, load_days, read_meta, good_slots, read_slots); repository paths; L0 cache path removed	bb858bfbcef48104494377bcb51c3651ab1b0170549b07ff54178c0c686f9a54
+l1_compressor/data/build_pairs.py	11.24/l1_compress/stage0/build_pairs.py	paths only	Folder and README references	ef22561777bc4ffc0a10301f8569a3fad681c9fbd195f3d933d6f2a7f302ad6e
+l1_compressor/data/extract_h.py	11.24/l1_compress/stage0/extract_h.py	edited	Check against the v5 L0 cache removed (the cache is not in this repository); folder references	fd0dd26890d6573fe89ea5124cfb462b14273fef43a43148e7e00279f845e9a3
+l1_compressor/fast_slow/quality.py	11.24/l1_compress/stage1/quality.py	paths only	Folder references	c66d58fa2a401233e0954c401c53a27bc0982906c6006489d89f50da766c2324
+l1_compressor/fast_slow/weights.py	11.24/l1_compress/stage1/weights.py	paths only	Folder references	adcaff5496c55860b4f00bb5a8e4c94d309ae80b32f02a1233f3d1de1cda4c44
+l1_compressor/fast_slow/v1/fast_slow.py	11.24/l1_compress/stage1/fast_slow.py	paths only	Import path one level deeper; README references	e9c5e04a40151b07c5a36e123b4529601cdcf8d6e3c8e0aafe08df2b4a0cd388
+l1_compressor/fast_slow/v1/numerics_check.py	11.24/l1_compress/stage1/numerics_check.py	paths only	Import paths (numerics.py now in acceptance/); README references	d436fbd87a7e1ad786fa09640e1b8ca9bf932a773c1a6eb3e4dc547d297e012f
+l1_compressor/fast_slow/v1/top_waveforms.py	11.24/l1_compress/stage1/top_waveforms.py	paths only	Import path one level deeper; README references	c9ebb8e253407fd1f89ffe138e179631ed6d582e0e345d77b49ba75c6bf9ecfc
+l1_compressor/train/model_l1c.py	11.24/l1_compress/train/model_l1c.py	paths only	README references	cb90207bea4e6346c4d5dada7e0a02dc039bab3a6eca96dd2abfe59d361b4aaa
+l1_compressor/train/train_l1c.py	11.24/l1_compress/train/train_l1c.py	paths only	README and env.sh references	71ddd2c311be01f0618eef697aadcf21568c8c45b4914a44d98b4ffa34fbc1cd
+l1_compressor/acceptance/numerics.py	11.22/l1_acceptance/numerics.py	paths only	Plan path relative to the repository	5c4a30fba49568af1483f789be2eb519b256a0a295bd3fb7e7fdb8dbabbedc81
+l1_compressor/acceptance/labels.py	11.24/l1_compress/acceptance/labels.py	edited	Merged with 11.22/l1_acceptance/labels/build_labels.py (HR, RR, MAP labels of every clean gate clip) and the clip sample of 11.22/l1_acceptance/features/extract_features.py, same rules and seed; PPV and demographic labels dropped (they need the mimic-code database and are not used here). Rebuilt HR, RR and MAP clips and labels match the originals exactly	35a3a56a9aafb0b9e6a92caa1cac05fe7339f985f6f8fbcebd29237ed6e4f007
+l1_compressor/acceptance/features.py	11.24/l1_compress/acceptance/features.py	paths only	Sample path; README references	7b7bc96540915953f499db471b1c2636685dc13bef69bfc739cd0abd3a3fab3d
+l1_compressor/acceptance/probes.py	11.24/l1_compress/acceptance/probes.py	paths only	README references	42c165684f420caacb540e62286ed29907660ce78dea58308b8d6e4c3f2e170a
+l1_compressor/run.sh		new	Stage commands	
+l1_compressor/README.md		new	Method, run steps and results	
+l1_compressor/tests/test_l1_compressor.py		new	CPU unit tests	
